@@ -2,6 +2,7 @@
   "permissions": {
     "allow": [
       "Bash(git commit:*)",
+      "Bash(git diff:*)",
       "Bash(ninja *)",
       "Bash(make *)",
       "Bash(git add:*)",
@@ -11,6 +12,7 @@
       "Bash(awk:*)"
     ],
     "deny": [],
-    "ask": [],
-  }
+    "ask": []
+  },
+  "includeCoAuthoredBy" : false
 }
