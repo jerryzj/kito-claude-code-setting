@@ -3,3 +3,6 @@ shell-snapshots/
 statsig/
 todos/
 projects/
+file-history/
+debug/
+history.jsonl
