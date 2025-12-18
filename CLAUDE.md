@@ -6,6 +6,10 @@
 - **Documentation Strings**: Use English for all docstrings
 - **CLAUDE.md File**: This CLAUDE.md file itself must always be written in English
 
+### Translation Rules
+- When translating documents to Traditional Chinese, keep technical terms with their English original in parentheses
+- Example: 向量暫存器檔案 (vector register file)、暫存器壓力 (register pressure)
+
 ### Code Style
 - Follow PEP 8 standards for python code
 - Ensures files end with exactly one newline
