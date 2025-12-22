@@ -10,3 +10,4 @@ stats-cache.json
 installed_plugins.json
 known_marketplaces.json
 marketplaces/
+telemetry/
