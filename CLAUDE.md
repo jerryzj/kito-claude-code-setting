@@ -14,3 +14,6 @@
 - Follow PEP 8 standards for python code
 - Ensures files end with exactly one newline
 - No trailing spaces from all file
+
+### GitHub Operations
+- Use `gh` command for all GitHub-related operations (e.g., viewing PRs, issues, creating PRs, etc.)
