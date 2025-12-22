@@ -6,3 +6,7 @@ projects/
 file-history/
 debug/
 history.jsonl
+stats-cache.json
+installed_plugins.json
+known_marketplaces.json
+marketplaces/
