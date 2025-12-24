@@ -1,4 +1,7 @@
-請幫我 review 為 git tree 上最後一個commit, 在 review 的時候請套用以下規則, review 完後脫離此模式:
+請幫我 review 指定的 commit（若 $ARGUMENTS 為空則預設為 HEAD），在 review 的時候請套用以下規則, 並且請用繁體中文回覆我, review 完後脫離此模式:
+
+# 取得 commit 資訊
+$ git show ${ARGUMENTS:-HEAD}
 
 # 角色定義
 
